@@ -9,7 +9,7 @@ error_reporting(E_ALL);
 $host = '127.0.0.1';
 $db   = 'data_synchronizer';
 $user = 'root';
-$pass = 'flexbox';
+$pass = 'yourpassword';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
